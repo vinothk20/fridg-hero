@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fridge Hero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <h1>Fridge Hero</h1>
+      <p>Turn random ingredients into dinner-time magic.</p>
+    </section>
+
+    <section class="ingredient-panel">
+      <label for="ingredient-1">Ingredient 1</label>
+      <input id="ingredient-1" type="text" placeholder="e.g. Tomato">
+
+      <label for="ingredient-2">Ingredient 2</label>
+      <input id="ingredient-2" type="text" placeholder="e.g. Paneer">
+
+      <label for="ingredient-3">Ingredient 3</label>
+      <input id="ingredient-3" type="text" placeholder="e.g. Garlic">
+
+      <button id="cook-btn" type="button">Cook Magic</button>
+      <p id="error-message" class="error-message" aria-live="polite"></p>
+    </section>
+
+    <section id="recipe-card" class="recipe-card hidden" aria-live="polite">
+      <p class="card-kicker">Today&apos;s Hero Dish</p>
+      <h2 id="dish-name"></h2>
+      <ol id="recipe-steps"></ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
